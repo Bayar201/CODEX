@@ -1,3 +1,3 @@
 # CODEX
 TUTORIAL
-i'm puzzled due to it's high tech mechanism
+i'm puzzled in the spite of it's high tech mechanism
