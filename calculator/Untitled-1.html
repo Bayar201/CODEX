@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <h2> BOSS 
+    </h2>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=2.0">
+    <title>JavaScript 3D Cube</title>
+    <style>
+        .body {
+            display: grid; 
+            place-items: center;
+            color: blue;
+            min-height: 100vh;
+            margin: 0;
+            background: #17202a;
+        }
+
+        .scene {
+            width: 160px;
+            height: 160px;
+            perspective: 600px;
+        }
+
+        .cube {
+            position: relative;
+            width: 160px;
+            height: 160px;
+            transform: rotateX(-20deg) rotateY(35deg);
+            transform-style: preserve-3d;
+            transition: transform 0.8s ease;
+        }
+
+        .face {
+            position: absolute;
+            display: grid;
+            width: 160px;
+            height: 160px;
+            box-sizing: border-box;
+            place-items: center;
+            border: 2px solid white;
+            color: white;
+            font: bold 1.2rem sans-serif;
+            opacity: 0.9;
+        }
+
+        .front { background: #e74c3c; transform: translateZ(80px); }
+        .back { background: #3498db; transform: rotateY(180deg) translateZ(80px); }
+        .right { background: #2ecc71; transform: rotateY(90deg) translateZ(80px); }
+        .left { background: #f1c40f; transform: rotateY(-90deg) translateZ(80px); }
+        .top { background: #9b59b6; transform: rotateX(90deg) translateZ(80px); }
+        .bottom { background: #e67e22; transform: rotateX(-90deg) translateZ(80px); }
+
+        button {
+            padding: 0.7rem 1rem;
+            border: 0;
+            border-radius: 0.4rem;
+            cursor: pointer;
+            font: 600 1rem sans-serif;
+        }
+    </style>
+</head>
+<div class="calculator>
+    <div class="calculator__display">0</div>
+    <div class=":calculator__keys"> ...</div>
+</div>
