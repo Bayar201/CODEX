@@ -1,0 +1,97 @@
+<!Doctypehtml>
+<head>
+    <div class="calculator">
+        <div class="calculator__display">0</div>
+        <div class="calculator__keys"> ...</div>
+   </div>
+   <style>
+    .calculator__keys {
+    display: grid;
+    object-fit: cover;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+   }
+   </style>
+   </head>
+   <div class="calculator__keys">
+    <button class="key--operator" data-action="add">+</button>
+    <button class="key--operator" data-action="substract">-</button>
+    <button class="key--operator" data-action="multiply">*</button>
+    <button class="key--operator" data-action="divide">/</button>
+    <button>7</button>
+    <button>8</button>
+    <button>9</button>
+    <button>4</button>
+    <button>5</button>
+    <button>6</button>
+    <button>1</button>
+    <button>2</button>
+    <button>3</button>
+    <button>0</button>
+    <button data-action="decimal">.</button>
+    <button data-action="clear">AC</button>
+    <button class="keys--equal" data-action="calculator">=</button>
+   </div>
+   <script>
+   const calculator = document.querySelector('.calculator');
+   const keys = calculator.querySelector('.calculator__keys');
+   keys.addEventListener('click', e => {
+    if (e.target.matches('button')) {
+        // the calculator logic will go here
+        // but i don't know how to do it
+    }
+   } )
+   const keys = e.target
+   const action = keys.dataset.action
+   if (!action) {
+    console.log('number key!')
+   }
+   if (
+    action === 'add' ||
+    action === 'substract' ||
+    action === 'multiply' ||
+    action === 'divide' 
+   )
+   {
+    console.log('operator key')
+   }
+   if (action === 'decimal') {
+    console.log('decimal key')
+   }
+   if (action === 'clear') {
+    console.log('clear key')
+   }
+   if (action === 'calculate') {
+    console.log('equal key')
+   }
+   const display = document.querySelector('.calculator__display')
+   keys.addEventListener('click', e => {
+    if (e.target.matches('button')) {
+     // Handle button clicks
+     const key = e.target
+     const action= key.dataset.action
+     const keyContent = key.textContent
+     const displayedNum = display.textContent
+    }
+    if (!action) {
+        if (displayedNum === '0') {
+            display.textContent = keyContent
+        } else {
+            display.text.Content = displayedNum = keyContent
+        }
+        if (action === 'decimal') {
+            display.textContent = displayedNum + '.'
+        }
+    }
+        if (
+            action === 'add' ||
+            action === 'subtract' ||
+            action === 'multiply' ||
+            action === "divide" ||
+        ) {
+            key.classList.add('is-depressed')
+        }
+    
+   </script>
